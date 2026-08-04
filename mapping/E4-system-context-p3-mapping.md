@@ -4,9 +4,8 @@
 
 Los escenarios de frontera pueden ser iniciados y recibidos por **"Profesionales del Centro"**,
 **"Administrador del Centro"**, **"Cliente"** y **"Recepcionista del Centro"**. Se declaran
-canales de entrada y salida de mensajería, SMS y correo; el post-it **"falta interfaz web"**
-expone una ausencia, no una interfaz declarada.
-← SCC / Source users, User data input interfaces, User data output interfaces, Target users (13 post-it)
+canales de entrada y salida de mensajería, SMS y correo.
+← SCC / Source users, User data input interfaces, User data output interfaces, Target users (12 post-it)
 
 ## Integraciones (frontera del sistema)
 
@@ -58,7 +57,6 @@ FR-011 El sistema DEBE admitir los dispositivos de destino declarados: PCs, note
 ## Fuera de alcance (por complemento)
 
 - Persistencia e intercambio con repositorios: las cuatro celdas de repositorios están vacías.
-- Interfaz web: no está declarada; el canvas solo registra **"falta interfaz web"**.
 - Cualquier canal, dispositivo, contrato, contraparte o intercambio no listado explícitamente arriba.
 - Escritura hacia el proveedor de mapas: no está declarada.
 
@@ -81,7 +79,6 @@ FR-011 El sistema DEBE admitir los dispositivos de destino declarados: PCs, note
 | E4-UDO-01 | FR-002 |
 | E4-UDO-02 | FR-003 |
 | E4-UDO-03 | FR-004 |
-| E4-UDO-04 | §Fuera de alcance; aclaración interfaz web |
 | E4-TU-01 | §Alcance, actor de destino |
 | E4-TU-02 | §Alcance, actor de destino |
 | E4-TU-03 | §Alcance, actor de destino |
@@ -105,4 +102,4 @@ FR-011 El sistema DEBE admitir los dispositivos de destino declarados: PCs, note
 | E4-TD-02 | FR-011 |
 | E4-TD-03 | FR-011 |
 
-Balance: 31 post-it, 3 integraciones, 11 FR de frontera, 4 aclaraciones y 4 celdas vacías reportadas.
+Balance: 30 post-it, 3 integraciones, 11 FR de frontera, 4 aclaraciones y 4 celdas vacías reportadas.
