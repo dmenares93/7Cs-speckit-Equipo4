@@ -1,0 +1,16 @@
+{
+  "source": "resources/Arquitectura para Sistema de Reservas con Agente Inteligente LLM.pdf",
+  "delivery_id": "E4",
+  "pages": [
+    {"page": 1, "canvas": "business_context", "evidence": "evidence/E4-000.png"},
+    {"page": 2, "canvas": "architectural_context", "evidence": "evidence/E4-001.png"},
+    {"page": 3, "canvas": "system_context", "evidence": "evidence/E4-002.png"},
+    {"page": 4, "canvas": "structural", "evidence": "evidence/E4-003.png"},
+    {"page": 5, "canvas": "functional", "evidence": "evidence/E4-004.png"},
+    {"page": 6, "canvas": "functional", "evidence": "evidence/E4-005.png"},
+    {"page": 7, "canvas": "functional", "evidence": "evidence/E4-007.png"},
+    {"page": 8, "canvas": "deployment", "evidence": "evidence/E4-009.png"},
+    {"page": 9, "canvas": "out_of_scope", "reason": "System Landscape Viewpoint"},
+    {"page": 10, "canvas": "out_of_scope", "reason": "diagram (no 7Cs canvas title)"}
+  ]
+}
