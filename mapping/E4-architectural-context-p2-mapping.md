@@ -19,7 +19,7 @@ P1: Adoptar una "Plataforma SaaS". [ACC / IT strategy]
 
 P2: Diseñar con enfoque "Cloud Native". [ACC / IT strategy]
 
-P3: Mantener "Integración desacoplada con sistemas existentes". [ACC / IT strategy]
+P3: Mantener una integración desacoplada, en la que los sistemas de los clientes se conecten a las API expuestas por nuestro sistema. [ACC / IT strategy; corrección de definición posterior al canvas]
 
 P4: Mantener "Configuración centralizada para múltiples centros". [ACC / IT strategy]
 
@@ -103,9 +103,9 @@ NFR-003 El sistema DEBE proteger la seguridad del sistema.
   ← ACC / Technology goals & drivers "Seguridad"
   [NEEDS CLARIFICATION: controles y criterio verificable no declarados]
 
-NFR-004 El sistema DEBE integrarse con el ecosistema declarado.
+NFR-004 El sistema DEBE exponer interfaces de integración desacopladas para que los sistemas de los clientes se conecten a él.
   ← ACC / Technology goals & drivers "Integrabilidad"
-  [NEEDS CLARIFICATION: sistemas, contratos y criterio verificable no declarados]
+  [NEEDS CLARIFICATION: sistemas de clientes, contratos y criterio verificable no declarados]
 
 NFR-005 El sistema DEBE responder con baja latencia conversacional.
   ← ACC / Technology goals & drivers "Baja latencia conversacional"
@@ -144,28 +144,28 @@ R-005: Aplicar la "Política de penalización por inasistencia".
 R-006: Operar exclusivamente mediante el canal de mensajería declarado.
   ← ACC / Situational constraints "Operar exclusivamente mediante WhatsApp"
 
-R-007: Integrarse al sistema de gestión existente.
-  ← ACC / Situational constraints "Integrarse al sistema de gestión existente"
+R-007: El sistema de gestión existente de cada cliente DEBE conectarse a las API expuestas por nuestro sistema.
+  ← ACC / Situational constraints "Integrarse al sistema de gestión existente" [corrección de definición posterior al canvas: la conexión es iniciada por el sistema del cliente]
 
 R-008: No reemplazar el sistema de gestión del centro.
   ← ACC / Situational constraints "No reemplazar el sistema de gestión del centro"
 
-R-009: Sincronizar disponibilidad y reservas en tiempo real.
+R-009: Recibir, mediante las API expuestas, actualizaciones de disponibilidad y reservas desde el sistema de gestión de cada cliente en tiempo real.
   ← ACC / Situational constraints "Sincronizar disponibilidad y reservas en tiempo real"
   [NEEDS CLARIFICATION: definir el máximo desfase admisible para "tiempo real"]
 
-FR-ACC-001 El sistema DEBE sincronizar la disponibilidad y las reservas con el sistema de gestión existente.
+FR-ACC-001 El sistema DEBE procesar las actualizaciones de disponibilidad y reservas que el sistema de gestión de cada cliente envíe mediante las API expuestas.
   ← ACC / Situational constraints "Sincronizar disponibilidad y reservas en tiempo real"
-  Escenario: Dada una modificación de disponibilidad o reserva, cuando el sistema la recibe o la origina, entonces sincroniza el cambio con el sistema de gestión existente.
+  Escenario: Dada una modificación de disponibilidad o reserva en el sistema de gestión de un cliente, cuando dicho sistema invoca la API de nuestro sistema, entonces este procesa y sincroniza el cambio.
   [NEEDS CLARIFICATION: el Functional Canvas del bundle responsable debe incorporar este requisito compensatorio; causa: ACC/R-009.]
 
 R-010: Operar continuamente 24×7.
   ← ACC / Situational constraints "Operar continuamente 24×7"
   [NEEDS CLARIFICATION: nivel de disponibilidad y régimen de mantenimiento no declarados]
 
-R-011: Integrar con APIs de terceros.
-  ← ACC / Situational constraints "Integración con APIs de terceros"
-  [NEEDS CLARIFICATION: terceros, contratos y responsabilidades no declarados]
+R-011: Exponer APIs para la integración de los sistemas de los clientes.
+  ← ACC / Situational constraints "Integración con APIs de terceros" [corrección de definición posterior al canvas: no se integran servicios de los clientes desde nuestro sistema]
+  [NEEDS CLARIFICATION: sistemas de clientes, contratos y responsabilidades no declarados]
 
 R-012: La disponibilidad de internet es una dependencia externa para operar.
   ← ACC / Situational constraints "Disponibilidad de internet"
@@ -175,7 +175,7 @@ R-012: La disponibilidad de internet es una dependencia externa para operar.
 
 - "Arquitectura desacoplada mediante adapters".
 - "Arquitectura SaaS Multi-tenant".
-- "Integración mediante APIs".
+- "APIs expuestas para la integración iniciada por los sistemas de los clientes".
 - "Diseño modular".
 - "Protección de datos personales".
 - "API REST para integración interna".
